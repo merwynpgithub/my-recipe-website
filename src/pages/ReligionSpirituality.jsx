@@ -15,7 +15,7 @@ function ReligionSpirituality() {
         <h1>
           Religion is my Foundation
           <br />
-          Spirituality is my destination
+          Spirituality is my Destination
         </h1>
 
         <p>

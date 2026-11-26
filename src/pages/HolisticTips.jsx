@@ -30,7 +30,7 @@ function HolisticTips() {
               height="768"
             />
             <div className="tip-card__body">
-              <h2>Religion is my Foundation. Spirituality is my destination</h2>
+              <h2>Religion is my Foundation. Spirituality is my Destination</h2>
               <p className="tip-card__excerpt">
                 I grew up Catholic. I have followed all the sacraments of
                 Christianity....
