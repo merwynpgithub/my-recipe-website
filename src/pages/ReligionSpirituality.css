@@ -1,0 +1,65 @@
+/* Long-form article: comfortable reading width, same green serif as the About Me section */
+.article {
+  max-width: 720px;
+  margin: 0 auto 40px;
+  text-align: left;
+}
+
+.article h1 {
+  color: #0f5132;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.article p {
+  color: #0f5132;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.article .article__highlight {
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-align: center;
+  margin: 28px 0;
+}
+
+/* Fills the article column on big screens, shrinks with the screen on small ones */
+.article__image {
+  display: block;
+  width: 100%;
+  max-width: 720px;
+  height: auto;
+  margin: 0 auto 28px;
+  border-radius: 12px;
+}
+
+.article__quote {
+  margin: 24px 0;
+  padding: 16px 24px;
+  border-left: 4px solid #0f5132;
+  background-color: #fff8d6;
+  color: #0f5132;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+.article .article__closing {
+  font-style: italic;
+}
+
+@media (max-width: 600px) {
+  .article p {
+    font-size: 16px;
+  }
+
+  .article__quote {
+    padding: 12px 16px;
+    font-size: 17px;
+  }
+}

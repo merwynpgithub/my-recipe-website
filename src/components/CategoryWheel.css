@@ -1,0 +1,218 @@
+.category-wheel {
+  width: 100%;
+  padding: 0 20px 80px;
+  text-align: center;
+}
+
+.category-wheel h2 {
+  color: #0f5132;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 30px;
+  font-weight: 400;
+}
+
+.category-wheel__stage {
+  --card-half-width: 100px;
+  --card-half-height: 32px;
+
+  position: relative;
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.category-wheel__svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.category-wheel__plate {
+  fill: #fffdf8;
+  filter: drop-shadow(0 10px 22px rgba(92, 78, 48, 0.16));
+}
+
+.category-wheel__sector {
+  stroke: #fffdf8;
+  stroke-width: 3;
+  stroke-linejoin: round;
+  cursor: pointer;
+  outline: none;
+  transition: filter 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.category-wheel__sector:hover {
+  filter: brightness(1.05);
+}
+
+.category-wheel__sector:focus-visible {
+  stroke: #0f5132;
+  stroke-width: 5;
+}
+
+/* Photo inside a slice (e.g. Mediterranean) */
+.category-wheel__photo {
+  pointer-events: none;
+  transition: filter 0.2s ease;
+}
+
+.category-wheel__photo--hover {
+  filter: brightness(1.05);
+}
+
+/* White label on a busy photo: a soft dark outline keeps it readable */
+.category-wheel__label--on-photo {
+  paint-order: stroke;
+  stroke: rgba(0, 0, 0, 0.55);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
+.category-wheel__label {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  letter-spacing: 0.3px;
+  text-anchor: middle;
+  dominant-baseline: central;
+  pointer-events: none;
+  user-select: none;
+  transition: opacity 0.2s ease;
+}
+
+.category-wheel__label--selected {
+  opacity: 0;
+}
+
+.category-wheel__hub {
+  pointer-events: none;
+}
+
+.category-wheel__hub circle {
+  fill: #fffdf8;
+  stroke: #e6dfcd;
+  stroke-width: 2;
+}
+
+.category-wheel__hub path {
+  fill: none;
+  stroke: #66703f;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.category-wheel__card-anchor {
+  position: absolute;
+  top: clamp(
+    var(--card-half-height),
+    var(--card-y),
+    calc(100% - var(--card-half-height))
+  );
+  left: clamp(
+    var(--card-half-width),
+    var(--card-x),
+    calc(100% - var(--card-half-width))
+  );
+  display: flex;
+  justify-content: center;
+  width: calc(var(--card-half-width) * 2);
+  transform: translate(-50%, -50%);
+}
+
+/* Invisible wrapper: only the Explore Recipes button shows */
+.category-wheel__card {
+  position: relative;
+  display: inline-flex;
+  outline: none;
+  scroll-margin: 32px;
+}
+
+.category-wheel__link {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 6px;
+  background-color: #0f5132;
+  color: #ffffff;
+  font-size: 15px;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.category-wheel__link:hover {
+  background-color: #0b3d26;
+}
+
+.category-wheel__link:focus-visible {
+  outline: 3px solid #d9a441;
+  outline-offset: 2px;
+}
+
+@media (min-width: 1000px) {
+  .category-wheel h2 {
+    font-size: 40px;
+  }
+
+  .category-wheel__stage {
+    --card-half-width: 125px;
+    --card-half-height: 40px;
+  }
+
+  .category-wheel__link {
+    padding: 14px 26px;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .category-wheel {
+    padding-bottom: 60px;
+    overflow-x: clip;
+  }
+
+  /* Wider than the screen so the wheel and its labels stay large on phones. */
+  .category-wheel__stage {
+    --card-half-width: 64px;
+    --card-half-height: 18px;
+    /* The stage hangs past the screen edge by 14% of the content width minus the
+       20px page padding. 10.9375% is that 14% expressed as a share of the 128% stage. */
+    --visible-edge: max(0px, calc(10.9375% - 20px));
+
+    width: 128%;
+    max-width: none;
+    margin-left: -14%;
+  }
+
+  .category-wheel h2 {
+    font-size: 25px;
+  }
+
+  /* Keep the button inside the visible part of the screen, not just the stage. */
+  .category-wheel__card-anchor {
+    left: clamp(
+      calc(var(--visible-edge) + var(--card-half-width) + 8px),
+      var(--card-x),
+      calc(100% - var(--visible-edge) - var(--card-half-width) - 8px)
+    );
+  }
+
+  .category-wheel__link {
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .category-wheel__sector,
+  .category-wheel__photo,
+  .category-wheel__label,
+  .category-wheel__link {
+    transition: none;
+  }
+}

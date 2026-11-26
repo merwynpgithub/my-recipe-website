@@ -1,0 +1,126 @@
+.site-footer {
+  border-top: 3px solid #800020;
+  background-color: #f7f5ef;
+  color: #0f5132;
+}
+
+.site-footer__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 40px 28px;
+}
+
+.site-footer__brand {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.site-footer__logo img {
+  display: block;
+  height: 72px;
+  width: auto;
+}
+
+.site-footer__blurb {
+  max-width: 280px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.site-footer__social {
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-footer__social-link {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid #0f5132;
+  color: #0f5132;
+  transition: color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.site-footer__social-link svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+.site-footer__social-link:hover {
+  transform: translateY(-2px);
+}
+
+.site-footer__social-link--facebook {
+  color: #1877f2;
+  border-color: #1877f2;
+}
+
+.site-footer__social-link--instagram {
+  color: #e4405f;
+  border-color: #e4405f;
+}
+
+.site-footer__social-link--youtube {
+  color: #ff0000;
+  border-color: #ff0000;
+}
+
+.site-footer__social-link:focus-visible,
+.site-footer__logo:focus-visible {
+  outline: 3px solid #d9a441;
+  outline-offset: 3px;
+}
+
+.site-footer__copy {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 40px 24px;
+  border-top: 1px solid #e6dfcd;
+  font-size: 13px;
+  color: #5b6b5f;
+}
+
+@media (max-width: 760px) {
+  .site-footer__inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 24px;
+    padding: 32px 20px 24px;
+  }
+
+  .site-footer__brand {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .site-footer__social {
+    justify-content: center;
+  }
+
+  .site-footer__copy {
+    padding: 14px 20px 20px;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-footer__social-link {
+    transition: none;
+  }
+
+  .site-footer__social-link:hover {
+    transform: none;
+  }
+}

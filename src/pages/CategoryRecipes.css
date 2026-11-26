@@ -1,0 +1,16 @@
+.category-recipes__back {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #0f5132;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.category-recipes__back:hover {
+  text-decoration: underline;
+}
+
+.category-recipes__back:focus-visible {
+  outline: 3px solid #d9a441;
+  outline-offset: 2px;
+}

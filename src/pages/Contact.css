@@ -1,0 +1,98 @@
+/* Contact page: green serif text, yellow cards like the recipe/tip cards */
+.contact-page {
+  color: #0f5132;
+}
+
+.contact-page .page-intro {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.contact-card {
+  max-width: 640px;
+  margin-bottom: 25px;
+  padding: 25px;
+  border-radius: 12px;
+  background-color: #ffe680;
+}
+
+.contact-card h2 {
+  margin: 0 0 12px;
+  font-size: 22px;
+}
+
+.contact-email {
+  font-size: 18px;
+  font-weight: 600;
+  color: #800020;
+  overflow-wrap: anywhere;
+}
+
+.contact-email:focus-visible,
+.contact-social__link:focus-visible {
+  outline: 3px solid #0f5132;
+  outline-offset: 3px;
+}
+
+.contact-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contact-social__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  border: 2px solid currentColor;
+  border-radius: 999px;
+  background-color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.contact-social__link svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+.contact-social__link:hover {
+  transform: translateY(-2px);
+}
+
+.contact-social__link--facebook {
+  color: #1877f2;
+}
+
+.contact-social__link--instagram {
+  color: #e4405f;
+}
+
+.contact-social__link--youtube {
+  color: #ff0000;
+}
+
+@media (max-width: 600px) {
+  .contact-card {
+    padding: 18px;
+  }
+
+  .contact-email {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-social__link {
+    transition: none;
+  }
+
+  .contact-social__link:hover {
+    transform: none;
+  }
+}
