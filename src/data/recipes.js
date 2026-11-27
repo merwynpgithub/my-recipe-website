@@ -2,6 +2,7 @@ import zestyTurkeyImage from "../assets/Flavor-Infused Zesty Turkey.png";
 import zucchiniShrimpImage from "../assets/Zucchini Shrimp Spaghetti.png";
 import nandosImage from "../assets/nandos.png";
 import creamySpinachTroutImage from "../assets/creamy-spinach-trout.png";
+import threeCupChickenImage from "../assets/asian.png";
 
 // `category` matches the last part of a category's link, e.g. /recipes/mediterranean.
 export const RECIPES = [
@@ -156,6 +157,42 @@ export const RECIPES = [
       "250 grams of butter; add salt to taste, 2 teaspoons pepper powder, 2 teaspoons paprika powder, 2 teaspoons chili powder, 3 teaspoons garlic powder, 2 teaspoons onion powder, and a bunch of rosemary and thyme. Mix well and slide it inside the skin.",
       "In another pan, take 3 lemons, juice them, and add a teaspoon of salt and pepper. Use a stick blender and keep adding 100 ml of olive oil until it becomes a well-blended emulsion. Place turkey over foil and pour this over the top of the turkey. Stuff turkey with 1 onion, 1 lemon and a bunch of rosemary and thyme.",
       "Cover with foil and place in oven at 350 degrees Fahrenheit for 1 hour. After an hour, remove the foil and place in the oven at 350 degrees for another 1.5 hours. Remember, each pound of turkey needs 15 minutes of cooking time. Do the math. Enjoy with baked potatoes.",
+    ],
+    closingNote: "Wow, lovely!",
+  },
+  {
+    emoji: "🍗",
+    title: "Three Cup Chicken",
+    // Photo shown on the recipe card instead of the emoji.
+    image: threeCupChickenImage,
+    description: "Taiwanese chicken simmered with ginger, garlic, soy and sesame oil, finished with fresh basil.",
+    category: "asian",
+    // From https://www.youtube.com/shorts/wchX1mY7avU
+    videoId: "wchX1mY7avU",
+    intro: "Let's make Taiwanese Food. Here is Three Cup Chicken.",
+    ingredients: [
+      "750 g chicken breast, cut into bite-sized pieces",
+      "1 tsp neutral oil",
+      "30 g ginger (about a 2-inch piece), thinly sliced",
+      "6 cloves garlic, lightly crushed",
+      "1 medium onion, sliced",
+      "1 green chili, sliced (adjust to taste)",
+      "½ tsp MSG",
+      "3 tbsp light soy sauce",
+      "1 tbsp dark soy sauce",
+      "2 tbsp toasted sesame oil",
+      "1 cup water",
+      "1 large handful fresh basil leaves (about 20-25 g)",
+      "Cooked jasmine rice or short-grain rice, for serving",
+    ],
+    directions: [
+      "Heat the neutral oil in a large pan or wok over medium heat.",
+      "Add the ginger, garlic, onion, and green chili. Stir-fry until fragrant.",
+      "Add the chicken breast and MSG. Cook, stirring occasionally, until the chicken is lightly golden.",
+      "Pour in the light soy sauce, dark soy sauce, toasted sesame oil, and water. Stir well to combine.",
+      "Cover and simmer for 10-12 minutes, or until the chicken is fully cooked and the sauce has reduced slightly.",
+      "Turn off the heat and add the fresh basil leaves. Toss until the basil wilts.",
+      "Serve immediately over steaming hot jasmine rice or short-grain rice.",
     ],
     closingNote: "Wow, lovely!",
   },
