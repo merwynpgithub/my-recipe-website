@@ -7,7 +7,7 @@ function ReligionSpirituality() {
   return (
     <section className="page-content">
       <PageMeta
-        title="Religion is my Foundation. Spirituality is my destination"
+        title="Religion is my Foundation. Spirituality is my Destination"
         description="Religion is my foundation and spirituality is my destination: reflections on faith, presence and mindful living."
       />
 
